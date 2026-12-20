@@ -38,6 +38,13 @@ Rameno se každých 8 s střídá mezi polohami *Stůj* (vodorovně, červené s
 Časování je v CSS animacích `@keyframes arm` a `@keyframes glow`. Uživatelům s vypnutými animacemi
 se zobrazí návěstidlo staticky v poloze *Volno*.
 
+### Vláček
+
+Dole po kolejích (`<div class="line">`) projíždí zleva doprava malý parní vláček se dvěma vagony a kouřem z komína,
+nakreslený jako SVG (`<svg class="train">`). Průjezd trvá asi 7 s, pak je ~19 s klid (celý cyklus 26 s, první
+průjezd 2 s po načtení). Délku cyklu a průjezdu upravíš v `.train { animation: … }` a `@keyframes train`.
+Uživatelům s vypnutými animacemi se vláček nezobrazí.
+
 ### Bezpečnostní hlavičky
 
 `_headers` obsahuje mimo jiné Content-Security-Policy, která povoluje jen inline styly a obrázky z vlastní domény
