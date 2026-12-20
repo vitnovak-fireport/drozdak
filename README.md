@@ -40,9 +40,10 @@ se zobrazí návěstidlo staticky v poloze *Volno*.
 
 ### Vláček
 
-Dole po kolejích (`<div class="line">`) projíždí zleva doprava malý parní vláček se dvěma vagony a kouřem z komína,
-nakreslený jako SVG (`<svg class="train">`). Průjezd trvá asi 7 s, pak je ~19 s klid (celý cyklus 26 s, první
-průjezd 2 s po načtení). Délku cyklu a průjezdu upravíš v `.train { animation: … }` a `@keyframes train`.
+Dole po kolejích (`<div class="line">`) projíždí střídavě oběma směry malý parní vláček se dvěma vagony a kouřem
+z komína, nakreslený jako SVG (`<svg class="train">`). Každý průjezd trvá asi 7 s, mezi průjezdy je ~19 s klid
+(celý cyklus tam a zpět 52 s, první průjezd 2 s po načtení). Při jízdě zpět se vláček zrcadlově otočí,
+aby lokomotiva jela vpředu. Délku cyklu a průjezdu upravíš v `.train { animation: … }` a `@keyframes train`.
 Uživatelům s vypnutými animacemi se vláček nezobrazí.
 
 ### Bezpečnostní hlavičky
