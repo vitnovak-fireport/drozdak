@@ -154,14 +154,14 @@
       left: -170px;
       width: 150px;
       height: 50px;
-      animation: train 52s linear 2s infinite;
+      animation: train 24s linear 2s infinite;
     }
-    /* tam (~7 s), klid (~19 s), zpátky otočený (~7 s), klid (~19 s) */
+    /* tam (7 s), klid (5 s), zpátky otočený (7 s), klid (5 s) */
     @keyframes train {
-      0%           { left: -170px; transform: scaleX(1); }
-      13.5%, 50%   { left: 100%;   transform: scaleX(1); }
-      50.01%       { left: 100%;   transform: scaleX(-1); }
-      63.5%, 100%  { left: -170px; transform: scaleX(-1); }
+      0%            { left: -170px; transform: scaleX(1); }
+      29.17%, 50%   { left: 100%;   transform: scaleX(1); }
+      50.01%        { left: 100%;   transform: scaleX(-1); }
+      79.17%, 100%  { left: -170px; transform: scaleX(-1); }
     }
     .train .puff {
       transform-box: fill-box;
